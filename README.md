@@ -1,6 +1,6 @@
 # 🏥 MedAI – AI-Powered Medical Diagnosis Platform
 
-MedAI is a **full-stack medical AI system** that predicts diseases like **lung cancer, brain tumor, skin cancer, and pneumonia** using trained machine learning models.  
+MedAI is a **full-stack medical AI system** that predicts diseases like **lung cancer, brain tumor, breat  cancer, and pneumonia** using trained machine learning models.  
 The platform provides a simple React interface where users can upload scans, select a disease model, and view AI predictions in real time.
 
 ---
